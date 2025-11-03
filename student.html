@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>語彙テスト（生徒用）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>語彙テスト（生徒用）</h1>
+
+    <label for="unitSelect">単元を選択：</label>
+    <select id="unitSelect"></select>
+    <button id="startBtn">テスト開始</button>
+
+    <div id="quizContainer" style="display:none;">
+      <p id="question"></p>
+      <input type="text" id="answerInput" placeholder="英語で入力">
+      <div>
+        <button id="answerBtn">答える</button>
+        <button id="nextBtn" style="display:none;">次へ</button>
+        <button id="endBtn" style="display:none;">終了</button>
+      </div>
+      <p id="result"></p>
+    </div>
+
+    <div id="scoreContainer" style="display:none;">
+      <h2>テスト結果</h2>
+      <p id="scoreText"></p>
+      <div id="mistakeList"></div>
+      <button id="reviewBtn">復習する</button>
+    </div>
+  </div>
+
+  <script src="student.js"></script>
+</body>
+</html>
